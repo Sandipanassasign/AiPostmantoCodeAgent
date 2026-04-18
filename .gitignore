@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+output/
+.DS_Store
+allure-results/
+test_output/
+conversion_log.txt
